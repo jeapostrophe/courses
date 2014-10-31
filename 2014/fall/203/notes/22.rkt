@@ -131,7 +131,7 @@
   (for ([n (in-range 1 25)])
     (define the-list (build-list n add1))
     (define the-real-list
-      (match 3
+      (match 1
         [3 (reverse the-list)]
         [2 (list 8 4 12 2 6 10 14 1 3 5 7 9 11 13 15)]
         [1 (shuffle the-list)]
