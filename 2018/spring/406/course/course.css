@@ -34,7 +34,7 @@ table.lectures td:nth-child(3) {
 }
 table.lectures td:nth-child(5) {
     text-align: left;
-    max-width: 2em;
+    max-width: 2.5em;
 }
 table.lectures td:nth-child(7) {
     text-align: left;
